@@ -1,3 +1,17 @@
+@article{chua2026gem,
+  title={GEM-MM: Reducing VLM Hallucination with Entropy-Guided Preference Alignment},
+  author={Chua, Yuanshan and Zhao, Xuejiao},
+  journal={arXiv preprint arXiv:2611.20016},
+  year={2026}
+}
+
+@article{yang2026ehr,
+  title={An EHR foundation model for clinical decision-making in intensive care},
+  author={Yang, Xiao and Zhao, Xuejiao and Shen, Zhiqi},
+  journal={arXiv preprint arXiv:2612.09222},
+  year={2026}
+}
+
 @article{chen2026cognivia,
   title={Cognivia: A Cognitive Behavioral Therapy Copilot for Evidence-Based Mental Healthcare},
   author={Chen, Qi and Luo, Siria Xiyueyao and Wang, Jian and Shi, Yuan and Rao, Haocong and Zhao, Xuejiao},
